@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sharon Maina | Backend Developer</title>
+<style>
+/* General Styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  background: #0f172a;
+  color: #e0e0e0;
+}
+header {
+  text-align: center;
+  padding: 60px 20px;
+  background: #020617;
+}
+h1 {
+  font-size: 48px;
+  margin: 0;
+  color: #38bdf8;
+}
+h2 {
+  color: #22d3ee;
+}
+p {
+  font-size: 18px;
+  max-width: 700px;
+  margin: 10px auto 0 auto;
+}
+a {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+/* Sections */
+section {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Two-column layout */
+.two-column {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  justify-content: space-between;
+}
+.two-column .text, .two-column .image {
+  flex: 1;
+  min-width: 280px;
+}
+
+/* About Me clean layout */
+.about-text, .about-image {
+  background: none;
+  padding: 0;
+  border: none;
+}
+.about-image img {
+  width: 250px;
+  border-radius: 12px;
+  display: block;
+  margin: auto;
+}
+
+/* General card style (Projects, GitHub/Contact) */
+.card {
+  background: #020617;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  border: 2px solid #38bdf8;
+}
+
+/* Projects container */
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+.cards-container .card {
+  width: 300px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+.cards-container .card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(0, 255, 255, 0.3);
+}
+
+/* Project images */
+.cards-container img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* Project links */
+.project-link {
+  margin-top: 10px;
+  display: inline-block;
+  background: #22d3ee;
+  color: #020617;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+.project-link:hover {
+  background: #38bdf8;
+  color: white;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 40px 20px;
+  background: #020617;
+  border-top: 2px solid #38bdf8;
+  font-weight: bold;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .two-column {
+    flex-direction: column;
+    text-align: center;
+  }
+  .cards-container .card {
+    width: 90%;
+  }
+  .about-image img {
+    width: 200px;
+  }
+}
+@media (max-width: 500px) {
+  h1 { font-size: 36px; }
+  h2 { font-size: 24px; }
+  p { font-size: 16px; }
+  .about-image img {
+    width: 180px;
+  }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Sharon Maina</h1>
+  <h2>Backend Developer</h2>
+  <p>Computer Science Student passionate about backend development and web technologies.</p>
+</header>
+
+<!-- About Me -->
+<section>
+  <h2>About Me</h2>
+  <div class="two-column">
+    <div class="about-text text">
+      <p>
+        I'm a Computer Science student at Egerton University and a backend developer focused on Node.js and Django. I love building APIs, working with databases, and creating web applications that solve real problems.
+      </p>
+      <p>
+        I also have experience with React for frontend development, which helps me build full-stack applications. I'm currently improving my backend skills and looking for internship opportunities where I can contribute and learn.
+      </p>
+    </div>
+    <div class="about-image image">
+      <img src="images/Sharon Maina 2.jpg" alt="Sharon Maina">
+    </div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section>
+  <h2>Projects</h2>
+  <div class="cards-container">
+    <!-- Project 1 -->
+    <div class="card">
+      <img src="images/intel.png" alt="Intel Store">
+      <h3>E-commerce Backend</h3>
+      <p>Node.js + MongoDB backend with authentication and payment integration.</p>
+      <a class="project-link" href="https://intel-store-e-commerce-shop.vercel.app/" target="_blank">View Project</a>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="card">
+      <img src="images/campus.png" alt="Campus.ID Hub">
+      <h3>Portfolio Website</h3>
+      <p>Digital ID platform built with modern web tech.</p>
+      <a class="project-link" href="https://campus-id-hub.vercel.app/" target="_blank">View Project</a>
+    </div>
+  </div>
+</section>
+
+<!-- GitHub & Contact -->
+<section>
+  <h2>GitHub & Contact</h2>
+  <div class="two-column">
+    <div class="text card">
+      <p>GitHub: <a href="https://github.com/CalvinMaina" target="_blank">Calvin Maina</a></p>
+      <p>Email: <a href="mailto:ntinyarisharon41@gmail.com">ntinyarisharon41@gmail.com</a></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Sharon Maina
+</footer>
+
+</body>
+</html>
